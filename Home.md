@@ -1,1 +1,1 @@
-Hello
+Moved to https://bot.palembani.xyz/docs/
